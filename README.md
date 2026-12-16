@@ -4,7 +4,10 @@
 
 [CSV Peek](https://github.com/Mela-Roo-Inc/csv-peek) is a free Mac app for opening, filtering and editing large CSV, TSV and delimited text files locally. Requires macOS 14 or later on Apple silicon or Intel.
 
+The first command trusts only the CSV Peek cask. Skip it if your version of Homebrew has no `trust` command.
+
 ```sh
+brew trust --cask mela-roo-inc/tap/csv-peek
 brew install --cask mela-roo-inc/tap/csv-peek
 ```
 

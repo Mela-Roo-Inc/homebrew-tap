@@ -7,7 +7,7 @@ cask "csv-peek" do
   desc "View, filter and edit large CSV and TSV files locally"
   homepage "https://github.com/Mela-Roo-Inc/csv-peek"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "CSV Peek.app"
 
