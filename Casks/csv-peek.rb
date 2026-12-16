@@ -1,6 +1,6 @@
 cask "csv-peek" do
-  version "1.2.0"
-  sha256 "75d0c0e7b0b4a049f7faace45531c7f8f45b9ec3fd4f1bcb0cec3b46fccfe255"
+  version "1.2.1"
+  sha256 "9f489be735681171b1a88e98aa1c4e591b8457cc181ad3077e894f4048cefa55"
 
   url "https://github.com/Mela-Roo-Inc/csv-peek/releases/download/v#{version}/csv-peek-#{version}-macos-universal.dmg"
   name "CSV Peek"
