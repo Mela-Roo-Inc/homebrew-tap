@@ -1,5 +1,17 @@
 # Mela Roo Homebrew tap
 
+## CSV Peek
+
+[CSV Peek](https://github.com/Mela-Roo-Inc/csv-peek) is a free Mac app for opening, filtering and editing large CSV, TSV and delimited text files locally. Requires macOS 14 or later on Apple silicon or Intel.
+
+```sh
+brew install --cask mela-roo-inc/tap/csv-peek
+```
+
+The cask verifies the SHA-256 checksum of the signed and notarized disk image from [GitHub Releases](https://github.com/Mela-Roo-Inc/csv-peek/releases/latest). Run `brew upgrade --cask mela-roo-inc/tap/csv-peek` to update.
+
+## Mailme
+
 **Let your agent email you without creating a new inbox or Mailme account.** With your own Google OAuth desktop client, Mailme can insert messages without permission to read existing mail. The optional app password can allow reading and sending.
 
 Install [Mailme](https://github.com/Mela-Roo-Inc/mailme) on macOS 13 or later. The formula downloads the signed, notarized universal binary from GitHub Releases and checks its SHA-256 digest.
