@@ -1,5 +1,7 @@
 # Mela Roo Homebrew tap
 
+**Let your agent email you without creating a new inbox or Mailme account.** With your own Google OAuth desktop client, Mailme can insert messages without permission to read existing mail. The optional app password can allow reading and sending.
+
 Install [Mailme](https://github.com/Mela-Roo-Inc/mailme) on macOS 13 or later. The formula downloads the signed, notarized universal binary from GitHub Releases and checks its SHA-256 digest.
 
 ```sh

@@ -1,9 +1,9 @@
 class Mailme < Formula
-  desc "Put notes and agent reports directly into your own Gmail inbox"
+  desc "Let your agent email you directly in your existing Gmail inbox"
   homepage "https://melarooinc.com/tools/mailme/"
-  url "https://github.com/Mela-Roo-Inc/mailme/releases/download/v1.3.0/mailme-1.3.0-macos-universal.zip"
-  version "1.3.0"
-  sha256 "f4824b961761d192a9d686702c8587140d25306125e026897ae88a6beb0bb5ab"
+  url "https://github.com/Mela-Roo-Inc/mailme/releases/download/v1.3.1/mailme-1.3.1-macos-universal.zip"
+  version "1.3.1"
+  sha256 "2ed95999573730b189a94ce7c2042e8a6b069dfbd4fd3c569753bf59d8ea1dc5"
   license "MIT"
 
   depends_on :macos
@@ -23,7 +23,9 @@ class Mailme < Formula
   def caveats
     <<~EOS
       Try a local preview with mailme --preview "Hello" > preview.eml
-      Connect your own account with mailme imap personal or your own OAuth client.
+      For insert-only access use mailme setup /path/to/client.json with your own
+      Google desktop OAuth client, then mailme login personal. The alternative
+      IMAP app password can grant permission to read and send mail.
       Optional integrations are off by default. Use mailme scheduler enable
       or mailme install-skills to opt in. Before uninstalling, run mailme uninstall
       to remove those integrations. Keychain data and queued notes are kept.
