@@ -6,8 +6,11 @@ class Mailme < Formula
   sha256 "f4824b961761d192a9d686702c8587140d25306125e026897ae88a6beb0bb5ab"
   license "MIT"
 
-  depends_on macos: :ventura
   depends_on :macos
+
+  on_macos do
+    depends_on macos: :ventura
+  end
 
   # Preserve the Developer ID signature on the notarized universal executable.
   skip_clean "bin/mailme"
